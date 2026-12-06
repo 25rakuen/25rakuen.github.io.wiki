@@ -102,7 +102,7 @@
 
 ## 英語版の編集
 
-英語版(https://25rakuen.github.io/en/)の訳し方は、英語で書いた別のページにまとめています。
+英語版(https://25rakuen.github.io/en/ )の訳し方は、英語で書いた別のページにまとめています。
 
 - [Editing the English edition](Editing-the-English-edition)
 
