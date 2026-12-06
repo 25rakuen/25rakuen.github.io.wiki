@@ -1,0 +1,83 @@
+# Editing the English edition
+
+This page explains how to translate and edit the English edition of the [#25楽園 Archive](https://25rakuen.github.io/en/). The Japanese editing guide is on the [Home](Home) page.
+
+The English edition uses the same layout as the Japanese site. Its text lives in files with the same names as the Japanese ones:
+
+- Tables and lists: the `_data/en/` folder (for example, `_data/en/world.yml`)
+- Prose: the `_includes/text/en/` folder (for example, `_includes/text/en/story.md`)
+
+Every English file already exists, so you never need to create a new one. Sections that have not been translated yet are hidden from the English page and listed under "More in Japanese" at the bottom, with links to the Japanese site. If only part of a section is untranslated, a one-line link to the Japanese site appears in its place.
+
+---
+
+## How to edit on GitHub
+
+1. Open the file you want to translate.
+2. Click the pencil icon (Edit this file) at the top right.
+3. Make your changes.
+4. Click "Commit changes...", write a short note about what you changed, and save.
+5. The site updates in 1–2 minutes. You can follow the progress in the "Actions" tab: a green check means done, a red × means an error.
+6. If the page still looks old, force-reload your browser (Windows: `Ctrl + Shift + R` / Mac: `Cmd + Shift + R`).
+
+If you are not a member of the editors' group, saving creates a "Propose changes" pull request instead. An editor will review it and merge it.
+
+---
+
+## Translating a `.yml` file
+
+1. Open the file in `_data/en/`. The first line says `translated: false`, followed by a copy of the Japanese content.
+2. Replace the Japanese text with English. Keep values such as `id`, `color`, `kind`, `year`, `url`, and `type` exactly as they are in the Japanese file.
+3. Change the first line to `translated: true` and save. The section then appears on the English page.
+
+While the file says `translated: false`, nothing from it shows on the English page, so you can translate a little at a time and switch it on when you are done.
+
+Rules for `.yml` files:
+
+- Put text inside `" "`. This keeps characters such as `#` and `:` from breaking the file.
+- Keep the indentation (the spaces at the start of each line) aligned with the surrounding lines. Use spaces, not tabs.
+- List items start with `- ` (a hyphen and a space).
+
+## Translating a `.md` file
+
+1. Open the file in `_includes/text/en/`. The first line is `<!-- untranslated -->`, followed by the Japanese text for reference.
+2. Replace the Japanese text with English.
+3. Delete the `<!-- untranslated -->` line and save. The text then appears on the English page.
+
+In `.md` files, leave a blank line between paragraphs, and write bold text as `**bold**`. A line that starts with `#` becomes a heading, so do not start a sentence with "#25楽園"; write “#25楽園” in quotation marks instead.
+
+## When the Japanese text changes
+
+Changes to the Japanese site do not update the English edition automatically. If you change a section that has already been translated, please update the English text too, or open an Issue so that someone else can.
+
+---
+
+## Style guide
+
+- Coined terms are written as "romanized Japanese (provisional English translation)." We will follow the author's preference if they give one.
+- Character names are romanized in Japanese order, family name first (for example, Watanabe Shangri-La Nagi, Yamada Zero).
+- Hashtags such as `#25楽園` and the per-character Origin hashtags stay in Japanese, because they are what people search for.
+- Quotes from the author are marked as translations (for example, "post on November 6, 2026; translated").
+
+| Japanese | English edition |
+|---|---|
+| 不立川特区 | Futachikawa Tokku (Futachikawa Special Zone for Population Growth) |
+| 楽園実験 | Rakuen Jikken (The Paradise Experiment) |
+| 編纂/編纂者 | Hensan / Hensansha (compilation / compilers) |
+| 狩人 | Kariudo (Hunter) |
+| 逆輸入 | Gyaku-yunyū (reverse import) |
+| 第一〜第三号国民 | Class 1–3 Citizens |
+| 聖ユニバース学院 | St. Universe Academy |
+
+The translations in this table are provisional. They were drafted by the site's maintainer, who is not a native English speaker. If you have a better idea for any of them, or would like to help settle on consistent terms, please suggest it in an Issue or a pull request. Contributions are very welcome.
+
+---
+
+## Content rules
+
+Please follow these rules when editing:
+
+- Include only information the author has published on X, pixiv, or BOOTH.
+- Do not include settings that have not been revealed yet or Discord-only information, unless the author has said it is fine.
+- Do not repost the author's illustrations. Link to the original posts instead.
+- When you write a guess, make it clear that it is a guess.
