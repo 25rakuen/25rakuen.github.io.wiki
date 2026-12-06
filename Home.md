@@ -1,4 +1,4 @@
-# 編集方法
+# 編集ガイド
 
 [#25楽園 資料集](https://25rakuen.github.io/) の編集のしかたです。
 サイトはGitHub Pages(Jekyll)で公開しています。ファイルを編集してコミットすると、1〜2分でサイトに反映されます。
@@ -30,7 +30,7 @@
 | 公開資料のリンク | `_data/sources.yml` |
 | ページ下の「このサイトについて」 | `_includes/text/footer.md` |
 
-`index.html`・`_layouts`・`assets` は見た目と骨組みのファイルです。ふだんは触らなくて大丈夫です。
+`index.html`・`en/index.html`・`_layouts`・`_includes/home.html`・`assets` は見た目と骨組みのファイルです。ボタンや見出しなど、サイトの部品の文字は `_data/ui.yml` にあります。ふだんは触らなくて大丈夫です。
 
 ---
 
@@ -97,6 +97,14 @@
 `#` で始まる行はメモ(コメント)で、サイトには表示されません。各ファイルの先頭に書き方の説明があります。
 
 保存してもうまく反映されず、Actionsタブが赤い×になっているときは、たいてい字下げのずれか `"` の閉じ忘れが原因です。直前に編集したところを見直してください。
+
+---
+
+## 英語版の編集
+
+英語版(https://25rakuen.github.io/en/)の訳し方は、英語で書いた別のページにまとめています。
+
+- [Editing the English edition](Editing-the-English-edition)
 
 ---
 
