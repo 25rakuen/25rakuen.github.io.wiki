@@ -54,8 +54,10 @@ Changes to the Japanese site do not update the English edition automatically. If
 
 ## Style guide
 
+The rules below are provisional. They describe how the English edition is written for now, and they may change as we discuss them. Suggestions are welcome in an Issue or a pull request.
+
 - Coined terms are written as "romanized Japanese (provisional English translation)." We will follow the author's preference if they give one.
-- Character names are romanized in Japanese order, family name first (for example, Watanabe Shangri-La Nagi, Yamada Zero).
+- Character names are written in Japanese order, family name first, with the family name in capitals (for example, WATANABE Shangri-La Nagi, YAMADA Zero). This follows a common convention for Japanese names in English and makes the order clear. After the first mention, the given name alone is fine (Nagi, Zero). This is a provisional choice for now, and it may change after discussion or if the author has a preference.
 - Hashtags such as `#25楽園` and the per-character Origin hashtags stay in Japanese, because they are what people search for.
 - Quotes from the author are marked as translations (for example, "post on November 6, 2026; translated").
 
@@ -88,7 +90,7 @@ These rules come from our agreement with the author. Please always follow them:
 Images:
 
 - Only illustrations of this work drawn by the author (野良犬アンタッチャブル, also as サントウカ) and short excerpts of the manga (no more than 1–2 pages) may be used.
-- Do not use images that involve other illustrators.
+- Do not use images that involve other illustrators (such as the commissioned title logo).
 - Do not post the whole manga. Link to the original posts instead.
 - Always link each image to its original post.
 
