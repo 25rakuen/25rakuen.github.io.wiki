@@ -67,7 +67,10 @@ Changes to the Japanese site do not update the English edition automatically. If
 | 狩人 | Kariudo (Hunter) |
 | 逆輸入 | Gyaku-yunyū (reverse import) |
 | 第一〜第三号国民 | Class 1–3 Citizens |
+| 人類存続庁 | Jinrui Sonzoku-chō (Agency for Human Survival) |
 | 聖ユニバース学院 | St. Universe Academy |
+
+The other in-world and meta terms are listed, with their provisional translations, in the [Glossary of the English edition](https://25rakuen.github.io/en/#glossary) (`_data/en/glossary.yml`).
 
 The translations in this table are provisional. They were drafted by the site's maintainer, who is not a native English speaker. If you have a better idea for any of them, or would like to help settle on consistent terms, please suggest it in an Issue or a pull request. Contributions are very welcome.
 
@@ -75,9 +78,18 @@ The translations in this table are provisional. They were drafted by the site's 
 
 ## Content rules
 
-Please follow these rules when editing:
+These rules come from our agreement with the author. Please always follow them:
 
-- Include only information the author has published on X, pixiv, or BOOTH.
-- Do not include settings that have not been revealed yet or Discord-only information, unless the author has said it is fine.
-- Do not repost the author's illustrations. Link to the original posts instead.
+- Include only information that is public and free to view on X, pixiv, BOOTH, and similar sites.
+- Do not include Discord-only information or paid content. If a paid story is released, include only its title and a brief summary.
+- Do not include settings that have not been revealed yet, unless the author has said it is fine.
 - When you write a guess, make it clear that it is a guess.
+
+Images:
+
+- Only illustrations of this work drawn by the author (野良犬アンタッチャブル, also as サントウカ) and short excerpts of the manga (no more than 1–2 pages) may be used.
+- Do not use images that involve other illustrators (such as the commissioned title logo).
+- Do not post the whole manga. Link to the original posts instead.
+- Always link each image to its original post.
+
+When you open a pull request, its description includes a checklist of these rules. The automatic check stays red until every item is checked.
