@@ -88,7 +88,7 @@ These rules come from our agreement with the author. Please always follow them:
 Images:
 
 - Only illustrations of this work drawn by the author (野良犬アンタッチャブル, also as サントウカ) and short excerpts of the manga (no more than 1–2 pages) may be used.
-- Do not use images that involve other illustrators (such as the commissioned title logo).
+- Do not use images that involve other illustrators.
 - Do not post the whole manga. Link to the original posts instead.
 - Always link each image to its original post.
 
