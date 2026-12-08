@@ -85,6 +85,7 @@ These rules come from our agreement with the author. Please always follow them:
 - Include only information that is public and free to view on X, pixiv, BOOTH, and similar sites.
 - Do not include Discord-only information or paid content. If a paid story is released, include only its title and a brief summary.
 - Do not include settings that have not been revealed yet, unless the author has said it is fine.
+- Base the content on information suitable for readers without an age restriction (around 15+). R-18 related information must be marked so that it is hidden by default (see "R-18 related information" below). Do not post the text or images of R-18 works themselves.
 - When you write a guess, make it clear that it is a guess.
 
 Images:
@@ -93,5 +94,15 @@ Images:
 - Do not use images that involve other illustrators (such as the commissioned title logo).
 - Do not post the whole manga. Link to the original posts instead.
 - Always link each image to its original post.
+
+### R-18 related information
+
+The site has a "Show R-18 related information" button near the top. Anything marked as below stays hidden until a reader presses it. The marks work the same way in the Japanese and English files.
+
+- In a `.yml` file, add `sensitive: true` to the item (sources, timeline events, relationship rows, glossary terms, schedule items, setting cards).
+- For a character, write the item under `points_sensitive:` instead of `points:`.
+- In a `.md` file, wrap the part in `<div class="sens" markdown="1">` and `</div>`, with a blank line after the opening tag and before the closing tag.
+
+Marked items show a small "R-18" badge, and the number of hidden items appears next to the button.
 
 When you open a pull request, its description includes a checklist of these rules. The automatic check stays red until every item is checked.
