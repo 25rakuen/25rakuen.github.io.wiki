@@ -85,7 +85,10 @@ These rules come from our agreement with the author. Please always follow them:
 - Include only information that is public and free to view on X, pixiv, BOOTH, and similar sites.
 - Do not include Discord-only information or paid content. If a paid story is released, include only its title and a brief summary.
 - Do not include settings that have not been revealed yet, unless the author has said it is fine.
-- Base the content on information suitable for readers without an age restriction (around 15+). R-18 related information must be marked so that it is hidden by default (see "R-18 related information" below). Do not post the text or images of R-18 works themselves.
+- Base the content on information suitable for readers without an age restriction (around 15+). The site is hosted on GitHub Pages, so it must also follow [GitHub's Acceptable Use Policies](https://docs.github.com/en/site-policy/acceptable-use-policies/github-acceptable-use-policies).
+- Do not write any sexual content, even if it is marked as hidden. Never write anything sexually suggestive about minor characters.
+- Mention violence, death, and other R-18G elements only briefly ("what kind of elements there are"). Do not describe them in detail or emphasize them. Mark such information so that it is hidden by default (see "R-18 related information" below).
+- When in doubt, do not write it; link to the author's post instead. Do not post the text or images of R-18 works themselves.
 - When you write a guess, make it clear that it is a guess.
 
 Images:
@@ -97,7 +100,7 @@ Images:
 
 ### R-18 related information
 
-The site has a "Show R-18 related information" button near the top. Anything marked as below stays hidden until a reader presses it. The marks work the same way in the Japanese and English files.
+The site has a "Show R-18 related information" button near the top. Anything marked as below stays hidden until a reader presses it. This mark is for brief mentions of R-18G elements such as violence and death. It is not a way to post sexual content. The marks work the same way in the Japanese and English files.
 
 - In a `.yml` file, add `sensitive: true` to the item (sources, timeline events, relationship rows, glossary terms, schedule items, setting cards).
 - For a character, write the item under `points_sensitive:` instead of `points:`.
