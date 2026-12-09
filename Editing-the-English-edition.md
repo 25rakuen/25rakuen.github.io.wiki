@@ -81,7 +81,7 @@ The translations in this table are provisional. They were drafted by the site's 
 The English edition is likely to be read more widely, including by people outside the fandom, so please choose words that cannot be misread as sexual or as glorifying violence.
 
 - Many characters are high school students (Nagi and Zero are 16). Do not add any romantic or physical nuance that is not in the Japanese, and never anything sexual.
-- Watch for phrases that are innocent in Japanese but suggestive in English. For example, for 一緒に眠る (Hakujitsu and Sakura), write "sleep side by side" or "fall asleep next to each other," not "sleep together."
+- Watch for phrases that are innocent in Japanese but suggestive in English. For example, 一緒に眠る should never become "sleep together." Describe couples only by their relationship (childhood friends, girlfriends, and so on), without any physical details.
 - For population-policy terms, use neutral words such as "reproduction" or "childbearing," not "breeding" or "mating" (for example, 世代交代交配の義務化 = Mandatory reproduction for generational turnover).
 - Translate violent terms plainly and briefly (for example, "sent to kill," "assassin"). Do not make them more vivid than the Japanese.
 - If you are unsure about a word, keep the Japanese section untranslated and ask in an Issue.
